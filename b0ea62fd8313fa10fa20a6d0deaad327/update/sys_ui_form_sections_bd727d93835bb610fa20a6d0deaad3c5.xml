@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="bd727d93835bb610fa20a6d0deaad3c5" sys_domain="global" table="x_1893212_gchms_servicetaskk" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-03 17:05:33</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f572fd93835bb610fa20a6d0deaad30a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1893212_gchms_servicetaskk" name="x_1893212_gchms_servicetaskk" sys_domain="global" view="Default view">bd727d93835bb610fa20a6d0deaad3c5</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1893212_gchms_servicetaskk" sys_domain="global" view="Default view">3d72bd93835bb610fa20a6d0deaad3fa</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-03 17:05:33</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-03 17:05:33</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f972bd93835bb610fa20a6d0deaad3f9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1893212_gchms_servicetaskk" name="x_1893212_gchms_servicetaskk" sys_domain="global" view="Default view">bd727d93835bb610fa20a6d0deaad3c5</sys_ui_form>
+            <sys_ui_section caption="section-2" display_value="section-2" name="x_1893212_gchms_servicetaskk" sys_domain="global" view="Default view">fd72bd93835bb610fa20a6d0deaad3ea</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-03 17:05:33</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1893212_gchms_servicetaskk</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-03 17:05:33</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>bd727d93835bb610fa20a6d0deaad3c5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1893212_gchms_servicetaskk</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="GCHMS" source="x_1893212_gchms">b0ea62fd8313fa10fa20a6d0deaad327</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="GCHMS">b0ea62fd8313fa10fa20a6d0deaad327</sys_scope>
+            <sys_update_name>sys_ui_form_sections_bd727d93835bb610fa20a6d0deaad3c5</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-03 17:05:33</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

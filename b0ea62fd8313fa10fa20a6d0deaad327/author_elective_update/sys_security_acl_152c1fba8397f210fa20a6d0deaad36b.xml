@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="DELETE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description/>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_1893212_gchms_service_task</name>
+        <operation display_value="delete">delete</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-02 11:30:19</sys_created_on>
+        <sys_id>152c1fba8397f210fa20a6d0deaad36b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1893212_gchms_service_task</sys_name>
+        <sys_package display_value="GCHMS" source="x_1893212_gchms">b0ea62fd8313fa10fa20a6d0deaad327</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GCHMS">b0ea62fd8313fa10fa20a6d0deaad327</sys_scope>
+        <sys_update_name>sys_security_acl_152c1fba8397f210fa20a6d0deaad36b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-02 11:30:19</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="GCHMS">b0ea62fd8313fa10fa20a6d0deaad327</application>
+        <file_path/>
+        <instance_id>119044a0fbf30258363cf633beefdc43</instance_id>
+        <instance_name>dev284440</instance_name>
+        <name>sys_security_acl_152c1fba8397f210fa20a6d0deaad36b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description/><local_or_existing>Existing</local_or_existing><name>x_1893212_gchms_service_task</name><operation display_value="delete">delete</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-02 11:30:19</sys_created_on><sys_id>152c1fba8397f210fa20a6d0deaad36b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1893212_gchms_service_task</sys_name><sys_package display_value="GCHMS" source="x_1893212_gchms">b0ea62fd8313fa10fa20a6d0deaad327</sys_package><sys_policy/><sys_scope display_value="GCHMS">b0ea62fd8313fa10fa20a6d0deaad327</sys_scope><sys_update_name>sys_security_acl_152c1fba8397f210fa20a6d0deaad36b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-02 11:30:19</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+        <payload_hash>1457066808</payload_hash>
+        <record_name>x_1893212_gchms_service_task</record_name>
+        <reverted_from/>
+        <source>a97c62318353fa10fa20a6d0deaad38b</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-02 11:30:19</sys_created_on>
+        <sys_id>5d2c1fba8397f210fa20a6d0deaad36f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19cae50396b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-02 11:30:19</sys_updated_on>
+        <type>Access Control</type>
+        <update_guid>1d2c1fbaf597f21073dbd863d39d126e</update_guid>
+        <update_guid_history>1d2c1fbaf597f21073dbd863d39d126e:1457066808</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-02 18:35:59</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
+        <sys_id>1e305f9b462b43ae84f0acc2caa8cd04</sys_id>
+        <sys_metadata>152c1fba8397f210fa20a6d0deaad36b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1893212_gchms_service_task</sys_name>
+        <sys_package display_value="GCHMS" source="x_1893212_gchms">b0ea62fd8313fa10fa20a6d0deaad327</sys_package>
+        <sys_parent display_value="">042c9bba8397f210fa20a6d0deaad365</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="GCHMS">b0ea62fd8313fa10fa20a6d0deaad327</sys_scope>
+        <sys_scope_delete display_value="">49d5d0a9e161446780990c944443a301</sys_scope_delete>
+        <sys_update_name>sys_security_acl_152c1fba8397f210fa20a6d0deaad36b</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_152c1fba8397f210fa20a6d0deaad36b">5d2c1fba8397f210fa20a6d0deaad36f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-02 18:35:59</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

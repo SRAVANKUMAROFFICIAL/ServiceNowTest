@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1907b8978353b610fa20a6d0deaad33c" extends="x_1893212_gchms_service_request" label="ServiceTask" max_length="40" name="x_1893212_gchms_servicetask" type="collection">
+        <element label="Service Task number" max_length="40" name="service_task_number" type="string"/>
+    </element>
+</database>

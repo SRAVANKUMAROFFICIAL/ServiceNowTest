@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1e8e2ab58353fa10fa20a6d0deaad302" extends="task" label="Service Request" max_length="40" name="x_1893212_gchms_service_request" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Issue Description" mandatory="true" max_length="255" name="issue_description" type="string_full_utf8"/>
+        <element label="Avidence" max_length="40" name="avidence" type="file_attachment"/>
+        <element label="Contact Numbe" mandatory="true" max_length="40" name="contact_numbe" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" label="Service Request Number" max_length="255" name="service_request_number" type="string_full_utf8"/>
+        <element attributes="edge_encryption_enabled=true" label="Flat number" mandatory="true" max_length="255" name="flat_number" type="string_full_utf8"/>
+        <element label="Contact Number" mandatory="true" max_length="40" name="contact_number" type="phone_number_e164"/>
+        <element attributes="edge_encryption_enabled=true" label="Issue Name" mandatory="true" max_length="255" name="issue_name" type="string_full_utf8"/>
+        <element attributes="encode_utf8=false" label="Requested For" mandatory="true" max_length="32" name="requested_for" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Email Id" mandatory="true" max_length="255" name="email_id" type="string_full_utf8"/>
+        <element attributes="edge_encryption_enabled=true" label="Flat Address" mandatory="true" max_length="255" name="flat_address" type="string_full_utf8"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Block" mandatory="true" max_length="40" name="block" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Block-C" sequence="2" value="Block-C"/>
+                <element inactive_on_update="false" label="Block-B" sequence="1" value="Block-B"/>
+                <element inactive_on_update="false" label="Block-D" sequence="3" value="Block-D"/>
+                <element inactive_on_update="false" label="Block-A" sequence="0" value="Block-A"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Issue Type" mandatory="true" max_length="40" name="issue_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Generic" sequence="0" value="Generic"/>
+                <element inactive_on_update="false" label="Finance" sequence="1" value="Finance"/>
+            </choice>
+        </element>
+    </element>
+</database>
