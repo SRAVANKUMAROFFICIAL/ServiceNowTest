@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b8727d93835bb610fa20a6d0deaad3fd" extends="x_1893212_gchms_service_request" label="SERVICETASKK" max_length="40" name="x_1893212_gchms_servicetaskk" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="1" label="States" max_length="40" name="states" type="string">
+            <choice/>
+        </element>
+    </element>
+</database>

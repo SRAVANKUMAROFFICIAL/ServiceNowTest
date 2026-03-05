@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="block" table="x_1893212_gchms_service_request" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>block</element>
+            <name>x_1893212_gchms_service_request</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-02 10:51:32</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>block</sys_name>
+            <sys_package display_value="GCHMS" source="x_1893212_gchms">b0ea62fd8313fa10fa20a6d0deaad327</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="GCHMS">b0ea62fd8313fa10fa20a6d0deaad327</sys_scope>
+            <sys_update_name>sys_choice_x_1893212_gchms_service_request_block</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-02 10:51:32</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>block</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Block-A</label>
+            <language>en</language>
+            <name>x_1893212_gchms_service_request</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-02 10:51:31</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-02 10:51:31</sys_updated_on>
+            <value>Block-A</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>block</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Block-B</label>
+            <language>en</language>
+            <name>x_1893212_gchms_service_request</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-02 10:51:32</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-02 10:51:32</sys_updated_on>
+            <value>Block-B</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>block</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Block-C</label>
+            <language>en</language>
+            <name>x_1893212_gchms_service_request</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-02 10:51:32</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-02 10:51:32</sys_updated_on>
+            <value>Block-C</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>block</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Block-D</label>
+            <language>en</language>
+            <name>x_1893212_gchms_service_request</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-02 10:51:32</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-02 10:51:32</sys_updated_on>
+            <value>Block-D</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>
